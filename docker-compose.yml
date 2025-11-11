@@ -1,0 +1,47 @@
+version: "3.8"
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: mindtraining-sqlserver
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=Your_password123
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver_data:/var/opt/mssql
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "/opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P Your_password123 -Q \"SELECT 1\"",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: .
+      dockerfile: MindTraining.Api/Dockerfile
+    container_name: mindtraining-api
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__SqlServer=Server=sqlserver,1433;Database=MindTraining;User Id=sa;Password=Your_password123;TrustServerCertificate=True;
+      - Jwt__Issuer=MindTraining
+      - Jwt__Audience=MindTrainingClient
+      - Jwt__Key=ChangeThisDevelopmentKeyToAStrongSecretValue!
+      - Storage__MediaRoot=/app/media
+    ports:
+      - "8080:8080"
+    volumes:
+      - media_storage:/app/media
+
+volumes:
+  sqlserver_data:
+  media_storage:
+

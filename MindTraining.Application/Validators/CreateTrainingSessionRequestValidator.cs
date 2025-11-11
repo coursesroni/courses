@@ -1,0 +1,29 @@
+using FluentValidation;
+using MindTraining.Domain.DTOs.Requests;
+
+namespace MindTraining.Application.Validators;
+
+public class CreateTrainingSessionRequestValidator : AbstractValidator<CreateTrainingSessionRequest>
+{
+    public CreateTrainingSessionRequestValidator()
+    {
+        RuleFor(x => x.Title)
+            .NotEmpty()
+            .MaximumLength(200);
+
+        RuleFor(x => x.Description)
+            .MaximumLength(2000)
+            .When(x => !string.IsNullOrWhiteSpace(x.Description));
+
+        RuleFor(x => x.Duration)
+            .GreaterThan(TimeSpan.Zero)
+            .LessThanOrEqualTo(TimeSpan.FromHours(6));
+
+        RuleFor(x => x.Order)
+            .GreaterThanOrEqualTo(0);
+
+        RuleForEach(x => x.Media)
+            .SetValidator(new CreateMediaResourceRequestValidator());
+    }
+}
+

@@ -1,0 +1,15 @@
+C:\Projects\RoniCourses\MindTraining.Application\bin\Debug\net9.0\MindTraining.Application.deps.json
+C:\Projects\RoniCourses\MindTraining.Application\bin\Debug\net9.0\MindTraining.Application.dll
+C:\Projects\RoniCourses\MindTraining.Application\bin\Debug\net9.0\MindTraining.Application.pdb
+C:\Projects\RoniCourses\MindTraining.Application\bin\Debug\net9.0\MindTraining.Domain.dll
+C:\Projects\RoniCourses\MindTraining.Application\bin\Debug\net9.0\MindTraining.Domain.pdb
+C:\Projects\RoniCourses\MindTraining.Application\obj\Debug\net9.0\MindTraining.Application.csproj.AssemblyReference.cache
+C:\Projects\RoniCourses\MindTraining.Application\obj\Debug\net9.0\MindTraining.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\RoniCourses\MindTraining.Application\obj\Debug\net9.0\MindTraining.Application.AssemblyInfoInputs.cache
+C:\Projects\RoniCourses\MindTraining.Application\obj\Debug\net9.0\MindTraining.Application.AssemblyInfo.cs
+C:\Projects\RoniCourses\MindTraining.Application\obj\Debug\net9.0\MindTraining.Application.csproj.CoreCompileInputs.cache
+C:\Projects\RoniCourses\MindTraining.Application\obj\Debug\net9.0\MindTrai.E3D2FDA7.Up2Date
+C:\Projects\RoniCourses\MindTraining.Application\obj\Debug\net9.0\MindTraining.Application.dll
+C:\Projects\RoniCourses\MindTraining.Application\obj\Debug\net9.0\refint\MindTraining.Application.dll
+C:\Projects\RoniCourses\MindTraining.Application\obj\Debug\net9.0\MindTraining.Application.pdb
+C:\Projects\RoniCourses\MindTraining.Application\obj\Debug\net9.0\ref\MindTraining.Application.dll

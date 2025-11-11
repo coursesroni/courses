@@ -1,0 +1,11 @@
+C:\Projects\RoniCourses\MindTraining.Domain\bin\Debug\net9.0\MindTraining.Domain.deps.json
+C:\Projects\RoniCourses\MindTraining.Domain\bin\Debug\net9.0\MindTraining.Domain.dll
+C:\Projects\RoniCourses\MindTraining.Domain\bin\Debug\net9.0\MindTraining.Domain.pdb
+C:\Projects\RoniCourses\MindTraining.Domain\obj\Debug\net9.0\MindTraining.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\RoniCourses\MindTraining.Domain\obj\Debug\net9.0\MindTraining.Domain.AssemblyInfoInputs.cache
+C:\Projects\RoniCourses\MindTraining.Domain\obj\Debug\net9.0\MindTraining.Domain.AssemblyInfo.cs
+C:\Projects\RoniCourses\MindTraining.Domain\obj\Debug\net9.0\MindTraining.Domain.csproj.CoreCompileInputs.cache
+C:\Projects\RoniCourses\MindTraining.Domain\obj\Debug\net9.0\MindTraining.Domain.dll
+C:\Projects\RoniCourses\MindTraining.Domain\obj\Debug\net9.0\refint\MindTraining.Domain.dll
+C:\Projects\RoniCourses\MindTraining.Domain\obj\Debug\net9.0\MindTraining.Domain.pdb
+C:\Projects\RoniCourses\MindTraining.Domain\obj\Debug\net9.0\ref\MindTraining.Domain.dll

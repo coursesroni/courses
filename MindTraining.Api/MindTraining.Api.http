@@ -1,0 +1,6 @@
+@MindTraining.Api_HostAddress = http://localhost:5017
+
+GET {{MindTraining.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
